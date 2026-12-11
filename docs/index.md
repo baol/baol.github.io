@@ -11,13 +11,13 @@ hide:
 *Complex software needs no complicated solutions.*
 { .tagline }
 
-I'm a software developer interested in free software, complex algorithms,
-operations research and security. I co-founded the LILiK free software lab in
-Florence, Italy, but that happened in the previous millennium.
+Software developer, into free software, algorithms, operations research and
+security. Co-founder of the LILiK free software lab in Florence, Italy, back in
+the previous millennium.
 
 ## Work
 
-At [HERE](https://www.here.com) I'm an Engineering Manager in Path Matching and
+Engineering Manager at [HERE](https://www.here.com), in Path Matching and
 Sensor Data Processing, responsible for the
 [Location Library](https://docs.here.com/workspace/docs/ll_docs_high-level-v2)
 and the
@@ -25,28 +25,38 @@ and the
 
 ## Research
 
-My papers are on
+Papers are on
 [Google Scholar](https://scholar.google.de/citations?user=rc-liiQAAAAJ&hl=en).
-I wrote [METSlib](https://github.com/coin-or/metslib), a C++ framework for big
-combinatorial optimization problems, and used it in a paper on vehicle routing.
-It also powered the Routist fleet optimization engine at KKT, the startup I
+[METSlib](https://github.com/coin-or/metslib), a C++ framework for big
+combinatorial optimization problems, was used in a paper on vehicle routing and
+later powered the Routist fleet optimization engine at KKT, the startup I
 founded.
+
+Back to the permutation flowshop in 2026: on the 240 large instances of the VFR
+benchmark (Vallada, Ruiz and Framinan, 2015), new best known makespans for 142
+and 57 matched ([results](https://github.com/baol/flowshop)).
 
 ## Projects
 
 <div class="grid cards projects" markdown>
-
--   [![Git Good showing a repository's history tree](images/projects/gg.png)](https://100allora.it/gg/)
-
-    [**Git Good**](https://100allora.it/gg/): a fast, native Git desktop app.
-    Browse the history tree, stage hunks or lines, rebase and recover
-    rewrites.
 
 -   [![The PDFCube showcase title slide](images/projects/pdfcube.png)](pdfcube/index.md)
 
     [**PDFCube**](pdfcube/index.md): a PDF presentation viewer with cube
     rotations, page flips and shattering glass, loved by LaTeX Beamer users
     since 2006.
+
+-   [![A green roadster mid-drift on opposite lock, with the telemetry panel open](images/projects/7m.png)](https://github.com/baol/7m)
+
+    [**7m**](https://github.com/baol/7m): a low-fi parking-lot drift game
+    with sim-level physics: a flexible chassis, Magic Formula tyres and a
+    limited-slip differential. Every slide comes out of the physics.
+
+-   [![A stained-glass window whose panes dance to the music](images/projects/synesthesia.png)](https://github.com/baol/synesthesia)
+
+    [**synestesia**](https://github.com/baol/synesthesia): listens to
+    whatever is playing and makes it dance, as stained glass, bubbles,
+    pendulums, northern lights or a ballroom seen from above.
 
 -   [![A Home Assistant dashboard drawn by hada in landscape](images/projects/hada.png)](https://github.com/baol/hada-kiosk)
 
@@ -65,9 +75,13 @@ founded.
 
 </div>
 
-Also in progress: **mets** (not public yet), neighborhood-based metaheuristics
-in Rust and a port of METSlib: tabu search, simulated annealing, late
-acceptance, iterated and memetic searches.
+Also in progress:
+
+- **mets** (not public yet): neighborhood-based metaheuristics in Rust and a
+  port of METSlib: tabu search, simulated annealing, late acceptance, iterated
+  and memetic searches.
+- [Git Good](https://100allora.it/gg/): an unfinished experiment in a native
+  Git desktop app.
 
 Most recent projects are human specs, AI code.
 
