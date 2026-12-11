@@ -32,9 +32,10 @@ combinatorial optimization problems, was used in a paper on vehicle routing and
 later powered the Routist fleet optimization engine at KKT, the startup I
 founded.
 
-Back to the permutation flowshop in 2026: on the 240 large instances of the VFR
-benchmark (Vallada, Ruiz and Framinan, 2015), new best known makespans for 142
-and 57 matched ([results](https://github.com/baol/flowshop)).
+In 2026 I went back to the permutation flowshop: on the 240 large instances of
+the VFR benchmark (Vallada, Ruiz and Framinan, 2015) my runs found new best
+known makespans for 142 and matched 57
+([results](https://github.com/baol/flowshop)).
 
 ## Projects
 
