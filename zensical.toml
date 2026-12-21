@@ -17,6 +17,7 @@ nav = [
   { "PDFCube" = "pdfcube/index.md" },
   { "Notes" = [
     "texts/index.md",
+    { "150 flowshop schedules (2026)" = "texts/flowshop-results.md" },
     { "Z-Wave traffic monitoring for 10€ (2016)" = "texts/A-tale-on-Z-Wave.md" },
   ] },
 ]

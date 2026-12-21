@@ -101,6 +101,7 @@ More on [GitHub](https://github.com/baol).
 
 ## Notes
 
+- [150 flowshop schedules, and how we got them](texts/flowshop-results.md) (December 2026)
 - [Z-Wave traffic monitoring for 10€](texts/A-tale-on-Z-Wave.md) (June 2016)
 
 ## Elsewhere
