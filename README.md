@@ -18,3 +18,4 @@ pages here at the same paths.
 |---|---|
 | `/gg/` | [baol/gg](https://github.com/baol/gg) |
 | `/alien-attack/` | [baol/alien-attack](https://github.com/baol/alien-attack) |
+| `/floral/` | [baol/floral](https://github.com/baol/floral) |

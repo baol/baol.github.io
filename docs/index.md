@@ -74,6 +74,12 @@ known makespans for 142 and matched 57
     [**Alien Attack**](https://100allora.it/alien-attack/): an arcade shooter
     in Rust and Bevy, designed with my kids. Plays in the browser.
 
+-   [![The word Flora with every letter filled with flowers, leaves and vines](images/projects/floral.png)](https://100allora.it/floral/)
+
+    [**Floral lettering**](https://100allora.it/floral/): type a word and its
+    letters fill with flowers, leaves and vines that never overlap, after a
+    method by Lingdong Huang. Runs in the browser, saves SVG and PNG.
+
 </div>
 
 Also in progress:

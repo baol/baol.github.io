@@ -1,6 +1,6 @@
 # 100allora.it, built with Zensical (https://zensical.org).
-# Other repositories publish under this domain too: /gg/ (baol/gg) and
-# /alien-attack/ (baol/alien-attack). Don't create pages at those paths.
+# Other repositories publish under this domain too: /gg/ (baol/gg),
+# /alien-attack/ (baol/alien-attack) and /floral/ (baol/floral). Don't create pages at those paths.
 
 [project]
 site_name = "Baol's little place on the Internet"
